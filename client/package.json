@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve --host 127.0.0.1 --port 5000",
+    "start": "ng serve --disable-host-check --port 3000",
     "test": "ng test"
   },
   "private": true,
@@ -21,9 +21,10 @@
     "@ngrx/store-devtools": "^14.2.0",
     "bootstrap": "^5.2.3",
     "jquery": "^3.7.0",
+    "LogiTrack": "file:",
     "rxjs": "~7.5.0",
     "tslib": "^2.3.0",
-    "zone.js": "~0.11.4"
+    "zoneu.js": "~0.11.4"
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^14.2.6",
@@ -31,7 +32,6 @@
     "@angular/compiler-cli": "^14.2.0",
     "@ngrx/schematics": "^14.2.0",
     "@types/jasmine": "~4.0.0",
-    "@types/node": "16.18.11",
     "concurrently": "^8.0.1",
     "jasmine-core": "~4.3.0",
     "jasmine-spec-reporter": "^7.0.0",
